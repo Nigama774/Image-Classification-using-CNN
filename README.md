@@ -9,25 +9,11 @@ The accuracy plots and Confusion Matrix are uploaded as well.
 
 ### Test Accuracy
 
-**97.6%**
+The training has reached an accuracy of **97.6%**
 
 ## Dataset
 
-The dataset is organized into three directories as follows: It contains 400 training images, 86 validation images and 86 test images. 
-
-dataset/
-│
-├── train/
-│   ├── cats/
-│   └── dogs/
-│
-├── validation/
-│   ├── cats/
-│   └── dogs/
-│
-└── test/
-    ├── cats/
-    └── dogs/
+The dataset is organized into three directories : dataset folder containing train, test, validation folders each containing cats, dogs folders. It contains 400 training images, 86 validation images and 86 test images. 
 
 ## Model Architecture
 
@@ -55,7 +41,9 @@ dataset/
 
 Image augmentation was applied to the training images using rotation, horizontal flipping, and zooming.
 
-## Evaluation
+### Test Accuracy
+
+**97.6%**
 
 The trained model was evaluated using:
 
